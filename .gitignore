@@ -1,0 +1,38 @@
+## Visual Studio build and cache outputs
+.vs/
+[Bb]in/
+[Oo]bj/
+publish/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+bld/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+## User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+## Visual Studio build logs and diagnostics
+[Ll]og/
+[Ll]ogs/
+*.log
+*.tlog
+
+## Test and coverage results
+TestResults/
+[Tt]est[Rr]esult*/
+
+## Agent / Local workspace metadata
+.agents/
+
+## Backup and temporary archives
+*.rar
+*.tmp
+*.bak
